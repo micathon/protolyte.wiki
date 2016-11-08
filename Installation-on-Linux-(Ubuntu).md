@@ -3,7 +3,7 @@
 1. $ cd facelooks
 1. $ virtualenv venv
 1. $ . venv/bin/activate
-1. _now venv has been activated_
+1. **Now venv has been activated**
 1. $ deactivate
 1. $ pip install Flask
 1. _assume current user is "mike"_
