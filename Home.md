@@ -6,8 +6,8 @@ Every image is stored in either an image folder or a folder named "$" contained 
 
 ## Commands
 
-1. Right Arrow: next image/grid
-1. Left Arrow: previous image/grid
+* Right Arrow: next image/grid
+* Left Arrow: previous image/grid
 1. Up Arrow: single > grid inner > grid core > grid outer > cycle: primary/secondary/tertiary
 1. Down Arrow: single outer > grid core > grid inner (grid outer: no action)
 1. Click: grid > single
