@@ -1,43 +1,19 @@
 ## Introduction
 
-[Facelooks](http://facelooks.org) lets you manage your image collection, is written in Python, and requires a free tool called [Flask](https://github.com/pallets/flask) (its database is SQLite which is bundled with Python). Facelooks is open source and web-based, yet almost all images are stored on the local hard drive. Facelooks' basic features let you navigate a tree of folders and image files using the arrow keys. Bottom-level folders let you display images in a grid. Clicking on the grid expands the image to full-screen.
+[Flakshare](http://flakshare.com) is an open source (completely free) web-based image sharing tool written in Python, which makes use of Flask and Dropbox.
 
-## Advanced Features
+Every image is stored in either an image folder or a folder named "$" contained in an image folder. All image folders (with certain exceptions) are stored in superfolders. A special superfolder named "z" contains the primary image folders. A subfolder of "z" which is also named "z" contains the tertiary image folders. All other image folders are assumed to be secondary image folders. Images are displayed in either a grid (defaults to 3 rows by 6 columns) or a single large image. The primary, secondary, and tertiary grids are collectively called grid outers. The grids beneath image folders are collectively called grid inners. The grids beneath "$" folders are collectively called grid cores. Image folder names beginning with an underscore are ignored. The user's local Dropbox folder is an ancestor folder of the root folder of all image folders.
 
-1. Play videos
-1. Combine up to 3 images on one slide
-1. Modify image ordering in grid
-1. Access bookmark list
-1. Tag images
-1. Magnify images (zoom in)
-1. Use URL builder to access web addresses which contain facelooker name
-1. Use URL builder to step through a numbered list of images
+## Commands
 
-## Basic Features
-
-1. Folder List
-
-        Left/Right: select  
-        Up: parent folder list  
-        Down/Enter: grid  
-        Click: grid  
-
-1. Grid of Images
-
-        Left/Right: previous/next grid  
-        Up: folder list  
-        Down/Enter: mono (current image)  
-        Click: mono  
-
-1. Mono Image
-
-        Single image  
-        Left/Right: previous/next image  
-        Up: grid  
-        Click: grid + current image  
-
-## Slide-Handler
-
-Up to 3 images displayed side-by-side. Clicking on any of the 3 images removes it. Clicking on white space toggles the display of a gray rectangle. Whenever a gray rectangle has been activated (displayed), and then an image other than the current slide is displayed and clicked on, the current slide is displayed and the image clicked on replaces the gray rectangle.
-
+1. Right Arrow: next image/grid
+1. Left Arrow: previous image/grid
+1. Up Arrow: single > grid inner > grid core > grid outer > cycle: primary/secondary/tertiary
+1. Down Arrow: single outer > grid core > grid inner (grid outer: no action)
+1. Click: grid > single
+1. R: reshuffle image lists
+1. Z: initialize current list indexes to zero
+1. S: sync database with image file hierarchy
+1. F: find users (perform search)
+1. Load Flakshare: initialize and reshuffle image lists
 
