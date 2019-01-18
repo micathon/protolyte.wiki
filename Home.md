@@ -8,12 +8,12 @@ Every image is stored in either an image folder or a folder named "$" contained 
 
 * Right Arrow: next image/grid
 * Left Arrow: previous image/grid
-1. Up Arrow: single > grid inner > grid core > grid outer > cycle: primary/secondary/tertiary
-1. Down Arrow: single outer > grid core > grid inner (grid outer: no action)
-1. Click: grid > single
-1. R: reshuffle image lists
-1. Z: initialize current list indexes to zero
-1. S: sync database with image file hierarchy
-1. F: find users (perform search)
-1. Load Flakshare: initialize and reshuffle image lists
+* Up Arrow: single > grid inner > grid core > grid outer > cycle: primary/secondary/tertiary
+* Down Arrow: single outer > grid core > grid inner (grid outer: no action)
+* Click: grid > single
+* R: reshuffle image lists
+* Z: initialize current list indexes to zero
+* S: sync database with image file hierarchy
+* F: find users (perform search)
+* Load Flakshare: initialize and reshuffle image lists
 
