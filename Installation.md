@@ -1,4 +1,5 @@
 ### Installation on Ubuntu Linux
+Note: this wiki page is obsolete, faces/facelooks substrings no longer valid
 
 1. $ sudo apt-get install python-virtualenv
 1. $ mkdir facelooks
