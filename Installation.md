@@ -15,9 +15,9 @@
 1. **Save .bashrc**
 1. **Restart Terminal**
 1. $ cd picro
-1. **All bytro folders located in picro/static/pixroot/
-1. **All image folders one level below (in the bytro folders)
-1. **After setting up your initial bytros, image folders/files:
+1. **All bytro folders located in picro/static/pixroot/**
+1. **All image folders one level below (in the bytro folders)**
+1. **After setting up your initial bytros, image folders/files:**
 1. **Next command initializes internal database:**
 1. $ flask initdb
 1. $ python3 picro.py
@@ -26,7 +26,7 @@
 1. localhost:6996/load
 1. 127.0.0.1:6996/load
 1. **Open Terminal to display debug/progress info**
-1. **Terminal will display yes/no prompt: enter Y
+1. **Terminal will display yes/no prompt: enter Y**
 1. Browser will display "Run picro" in empty client window when done
 1. **Press Ctrl+C to terminate the Flask web server**
 1. **To launch Picrolyte:**
