@@ -15,16 +15,26 @@ Note: this wiki page is obsolete, faces/facelooks substrings no longer valid
 1. export FLASK_APP="picro.py"
 1. **Save .bashrc**
 1. **Restart Terminal**
-1. $ cd facelooks
-1. **Next (optional) command initializes empty database:**
+1. $ cd picro
+1. **All bytro folders located in picro/static/pixroot/
+1. **All image folders one level below (in the bytro folders)
+1. **After setting up your initial bytros, image folders/files:
+1. **Next command initializes internal database:**
 1. $ flask initdb
-1. $ cd faces
-1. $ python faces.py
-1. **Go on the Internet**
+1. $ python3 picro.py
+1. **Run your web browser**
 1. **Type one of the following 2 addresses in the address bar:**
-1. localhost:6996/foldr
-1. 127.0.0.1:6996/foldr
+1. localhost:6996/load
+1. 127.0.0.1:6996/load
 1. **Open Terminal to display debug/progress info**
+1. **Terminal will display yes/no prompt: enter Y
+1. Browser will display "Run picro" in empty client window when done
 1. **Press Ctrl+C to terminate the Flask web server**
-
-
+1. **To launch Picrolyte:**
+1. $ cd picro
+1. $ python3 picro.py
+1. **Run your web browser**
+1. **Type one of the following 2 addresses in the address bar:**
+1. localhost:6996
+1. 127.0.0.1:6996
+1. **Press Ctrl+C again to terminate the Flask web server**
