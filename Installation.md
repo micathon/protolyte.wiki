@@ -12,6 +12,7 @@
 1. **Now venv has been activated**
 1. $ pip install Flask
 1. **Assume current user is "mike" and root folder of his projects is Documents**
+1. **Under Windows the following Edit/export commands are replaced with their equivalents**
 1. **Edit .bashrc**
 1. export PICRO_PATH="/home/mike/Documents/picro"
 1. export FLASK_APP="picro.py"
