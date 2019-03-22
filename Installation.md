@@ -1,5 +1,4 @@
 ### Installation on Ubuntu Linux/Windows
-Note: this wiki page is obsolete, faces/facelooks substrings no longer valid
 
 1. $ mkdir picro
 1. $ cd picro
