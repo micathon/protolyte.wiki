@@ -1,8 +1,12 @@
 ## Introduction
 
-Picrotapes is an open source (completely free) web-based image sharing tool written in Python, which makes use of Flask and Dropbox. Every image is stored in either an image folder (called a row, which may contain multiple images) or a folder named "$" contained in an image folder. All rows are stored in tapes. The Picrotapes database contains a list of tapes.
+This Picrolyte project is the prototype of a more ambitious project (the full version) which attempts to monetize Picrolyte functionality. The full version is no longer under development. To launch Protolyte, visit localhost:6996 in your browser after running its Python script.
 
-Images are displayed in either a grid (defaults to 3 rows by 6 columns) or a single large image. The image grids corresponding to the tapes in the database are called grid outers. The grids corresponding to rows are called grid inners. The grids corresponding to "$" subfolders of rows are called grid cores. Row names beginning with an underscore are ignored. The user's local Dropbox folder is an ancestor folder of the root folder of all rows. To launch Picrotapes, visit localhost:5000 in your browser.
+## Image Database Structure
+
+Every image is stored in either an image folder (called a picro, which may contain multiple images) or a folder named "$" contained in an image folder. All picros (rows of pictures) are stored in bytros. The Picrolyte database consists of a list of bytros. Only one bytro is stored in RAM at any given time
+
+Images are displayed in either a grid of 3 rows by 6 columns, or a single large image. The image grids corresponding to picros are called grid inners. The grids corresponding to "$" subfolders of picros are called grid cores. The grids corresponding to the bytros in the database are called grid outers.
 
 ## Commands
 
@@ -15,12 +19,6 @@ Images are displayed in either a grid (defaults to 3 rows by 6 columns) or a sin
 * R: reshuffle image lists
 * Z: initialize current list indexes to zero
 * S: sync database with image file hierarchy
-* D: single > delete image file
-* X, C: single > cut/copy image file
-* U: undo cut/copy/delete/paste
 * Click: grid > paste if clipboard has image file, current image file is moved to hole or end
 * Click: caption > edit caption
-* K: toggle display of kaptions
-* M: toggle max mode, maximize size of single image
-* F: find users (perform search)
 * H, ?: cycle > help screen > no help displayed > column(s) of command letter buttons
