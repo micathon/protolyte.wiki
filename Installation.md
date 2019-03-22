@@ -1,18 +1,18 @@
-### Installation on Ubuntu Linux
+### Installation on Ubuntu Linux/Windows
 Note: this wiki page is obsolete, faces/facelooks substrings no longer valid
 
-1. $ sudo apt-get install python-virtualenv
-1. $ mkdir facelooks
-1. $ cd facelooks
-1. $ virtualenv venv
-1. $ . venv/bin/activate
+1. $ mkdir picro
+1. $ cd picro
+1. Linux> $ python3 -m venv venv
+1. Windows> $ py -3 -m venv venv
+1. Linux> $ . venv/bin/activate
+1. Windows> $ venv\Scripts\activate
 1. **Now venv has been activated**
-1. $ deactivate
 1. $ pip install Flask
-1. **Assume current user is "mike"**
+1. **Assume current user is "mike" and root folder of his projects is Documents**
 1. **Edit .bashrc**
-1. export FACES_PATH="/home/mike/facelooks/faces"
-1. export FLASK_APP="faces.py"
+1. export PICRO_PATH="/home/mike/Documents/picro"
+1. export FLASK_APP="picro.py"
 1. **Save .bashrc**
 1. **Restart Terminal**
 1. $ cd facelooks
