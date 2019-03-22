@@ -30,6 +30,8 @@
 1. Browser will display "Run picro" in empty client window when done
 1. **Press Ctrl+C to terminate the Flask web server**
 1. **To launch Picrolyte:**
+1. Linux> $ . venv/bin/activate
+1. Windows> $ venv\Scripts\activate
 1. $ cd picro
 1. $ python3 picro.py
 1. **Run your web browser**
