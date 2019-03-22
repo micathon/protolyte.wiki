@@ -1,6 +1,6 @@
 ### Installation on Ubuntu Linux/Windows
 
-1. Run your terminal (command prompt)
+1. **Run your terminal (command prompt)**
 1. **Install Python 3 if needed**
 1. **If Python 3 not installed, entering python3 gives an error message**
 1. $ mkdir picro
