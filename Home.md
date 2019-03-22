@@ -10,15 +10,16 @@ Images are displayed in either a grid of 3 rows by 6 columns, or a single large 
 
 ## Commands
 
-* Right Arrow: next image/grid
-* Left Arrow: previous image/grid
-* Up Arrow: single > grid inner > grid core > grid outer > cycle thru tape list
-* Down Arrow: single outer > grid core > grid inner (grid outer: no action)
-* Click: folder name > grid > single > toggle folder name display (lower right corner)
-* Esc: toggle display of tape name and list of row names
+* Right Arrow: next image/grid/picro
+* Left Arrow: previous image/grid/picro
+* Click: picro name > grid innner > single
+* Click: grid core > single
+* Click: grid outer > single outer
+* Up Arrow: single > grid inner > grid core > grid outer > cycle thru bytro list
+* Down Arrow: single outer > grid outer > grid core > grid inner
+* Enter: toggle display of bytro name, list of picro names / grid or single
 * R: reshuffle image lists
 * Z: initialize current list indexes to zero
-* S: sync database with image file hierarchy
-* Click: grid > paste if clipboard has image file, current image file is moved to hole or end
-* Click: caption > edit caption
-* H, ?: cycle > help screen > no help displayed > column(s) of command letter buttons
+* S, T: sync database/bytro with image file hierarchy
+* H: toggle help menu
+* Load Picrolyte: initialize and reshuffle picros
