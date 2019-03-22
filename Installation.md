@@ -10,7 +10,7 @@
 1. Windows> $ py -3 -m venv venv
 1. Linux> $ . venv/bin/activate
 1. Windows> $ venv\Scripts\activate
-1. **Now venv has been activated**
+1. **Now venv (virtual-environment) has been activated**
 1. $ pip install Flask
 1. **Assume current user is "mike" and root folder of his projects is Documents**
 1. **Under Windows the following Edit/export commands are replaced with their equivalents**
