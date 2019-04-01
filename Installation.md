@@ -22,7 +22,7 @@
 1. $ cd picro
 1. **All bytro folders located in picro/static/pixroot/**
 1. **All image folders one level below (in the bytro folders)**
-1. **After setting up your initial bytros, image folders/files:**
+1. **After setting up your initial bytros, image folders/files, continue:**
 1. **Next command initializes internal database:**
 1. $ flask initdb
 1. $ python3 picro.py
