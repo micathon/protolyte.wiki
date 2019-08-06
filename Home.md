@@ -1,6 +1,6 @@
 ## Introduction
 
-This [Picrolyte](http://treenimation.net/picrolyte/) project is the prototype of a more ambitious project (the full version) which attempts to monetize Picrolyte functionality. The full version is no longer under development. To launch Picrolyte, visit localhost:6996 in your browser after running its Python script.
+This Protolyte project is the prototype of a more ambitious project called [Picrolyte](http://treenimation.net/picrolyte/), which attempts to monetize Protolyte functionality. To launch Protolyte, visit localhost:6996 in your browser after running its Python script.
 
 ## Image Database Structure
 
