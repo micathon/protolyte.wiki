@@ -3,7 +3,7 @@
 1. **Run your terminal (command prompt)**
 1. **Install Python 3 if needed**
 1. **If Python 3 not installed, entering python3 gives an error message**
-1. **For project root, use picro, not picrolyte**
+1. **For project root, use picro**
 1. $ mkdir picro
 1. $ cd picro
 1. Linux> $ python3 -m venv venv
@@ -34,7 +34,7 @@
 1. **Terminal will display yes/no prompt: enter Y**
 1. Browser will display "Run picro" in empty client window when done
 1. **Press Ctrl+C to terminate the Flask web server**
-1. **To launch Picrolyte:**
+1. **To launch Protolyte:**
 1. $ cd picro
 1. Linux> $ . venv/bin/activate
 1. Windows> $ venv\Scripts\activate
